@@ -1,0 +1,22 @@
+DAY 15 — SE ATTACK CHAIN SIMULATOR
+
+1. OSINT
+Passive reconnaissance on an authorized domain
+
+2. TARGET PROFILE
+Build a fictional target profile
+
+3. PHISHING DETECTION
+Analyze suspicious URL
+
+4. AWARENESS TEMPLATE
+Generate security-awareness scenario
+
+5. INCIDENT RESPONSE
+Trigger defensive containment actions
+
+
+
+this file contains the example I'm gonna run on the demo
+
+for analyse the url : https://mail.google.com/mail/u/0/#inbox/FMfcgzQhVrMvqzPfwSLqsNXxbSLqGQSG

@@ -1,0 +1,16 @@
+{
+    "incident": {
+        "type": "phishing",
+        "severity": "HIGH"
+    },
+    "actions": [
+        "LOCK user account",
+        "Revoke active sessions",
+        "Notify SOC team",
+        "Preserve mail logs",
+        "Quarantine email",
+        "Block sender domain",
+        "Scan attachments in sandbox"
+    ],
+    "timestamp": "2026-08-20 02:05:09.001405"
+}

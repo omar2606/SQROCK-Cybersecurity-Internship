@@ -1,0 +1,34 @@
+DAY 13 - SIEM LOG ANALYSIS ALERT REPORT
+
+1. Brute Force Alert
+
+Alert:
+[ALERT] Brute force detected: admin (3 failures) from IP 45.33.32.156
+
+Analysis:
+The parser detected three failed login attempts associated with the
+admin account. The repeated failures triggered the brute-force
+detection threshold of three attempts.
+
+Potential security concern:
+This activity may indicate password guessing or a brute-force attempt.
+The source IP should be investigated and the affected account should
+be reviewed for unauthorized access.
+
+2. Suspicious Email Rule Alert
+
+Alert:
+[ALERT] Suspicious email rule created by: admin
+
+Analysis:
+The parser detected the creation of an email forwarding rule for the
+admin account.
+
+Potential security concern:
+An unexpected forwarding rule can be an indicator of account compromise
+because an attacker may use it to receive copies of the victim's emails.
+
+Conclusion:
+The SIEM parser successfully identified two suspicious events from the
+provided sample logs: repeated failed login attempts and a suspicious
+email forwarding rule.

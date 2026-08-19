@@ -1,0 +1,6 @@
+timestamp: 2026-08-18 16:53:15.327497
+hostname: Omar-Ashraf
+os: Windows
+version: 11
+user: LapTop
+cwd: C:\Users\LapTop\OneDrive - Faculty of Engineering Ain Shams University\Desktop\SQROCK Internship\Phase-1\Day08-USB-Drop
